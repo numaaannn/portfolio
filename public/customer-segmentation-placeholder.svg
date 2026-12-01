@@ -1,14 +1,26 @@
-<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="675" fill="#07111F"/>
-  <path d="M0 560C180 500 300 580 470 520C650 456 760 500 920 430C1040 378 1110 390 1200 350V675H0V560Z" fill="#0E2A3B"/>
-  <path d="M0 590C180 530 320 615 500 548C680 480 810 540 960 462C1060 410 1125 420 1200 390" stroke="#42D3C7" stroke-width="4" opacity=".8"/>
-  <g fill="#F4C95D">
-    <circle cx="260" cy="320" r="16"/><circle cx="420" cy="240" r="12"/><circle cx="520" cy="390" r="18"/><circle cx="700" cy="285" r="14"/><circle cx="850" cy="365" r="20"/><circle cx="965" cy="210" r="13"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" fill="none">
+  <rect width="1200" height="700" fill="#DCD9CF"/>
+  <rect x="112" y="82" width="976" height="536" rx="12" fill="#F7F5EF"/>
+  <path d="M112 94a12 12 0 0 1 12-12h952a12 12 0 0 1 12 12v48H112V94Z" fill="#252720"/>
+  <circle cx="143" cy="111" r="5" fill="#B8D769"/>
+  <text x="163" y="117" fill="#F1EFE7" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">SEGMENT EXPLORER</text>
+  <text x="152" y="185" fill="#252720" font-family="Arial,sans-serif" font-size="25" font-weight="700">Customer segments</text>
+  <text x="152" y="211" fill="#77786F" font-family="Arial,sans-serif" font-size="12">PCA projection · K-Means clustering</text>
+  <rect x="152" y="239" width="580" height="326" rx="7" fill="#F0EEE7" stroke="#DFDDD4"/>
+  <text x="177" y="272" fill="#67685F" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">CLUSTER MAP</text>
+  <path d="M194 514H700M194 310V514" stroke="#CCC9BF" stroke-width="1"/>
+  <path d="M194 463H700M194 412H700M194 361H700" stroke="#DFDDD4" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M295 310V514M396 310V514M497 310V514M598 310V514" stroke="#DFDDD4" stroke-width="1" stroke-dasharray="3 6"/>
+  <g fill="#7B9340" fill-opacity=".84"><circle cx="263" cy="431" r="7"/><circle cx="281" cy="405" r="6"/><circle cx="304" cy="423" r="8"/><circle cx="322" cy="390" r="6"/><circle cx="335" cy="418" r="5"/><circle cx="290" cy="452" r="5"/><circle cx="350" cy="440" r="7"/><circle cx="371" cy="405" r="5"/><circle cx="328" cy="457" r="6"/></g>
+  <g fill="#C7864C" fill-opacity=".86"><circle cx="481" cy="351" r="7"/><circle cx="501" cy="370" r="6"/><circle cx="526" cy="342" r="8"/><circle cx="548" cy="359" r="5"/><circle cx="565" cy="332" r="6"/><circle cx="522" cy="389" r="5"/><circle cx="574" cy="378" r="7"/><circle cx="596" cy="349" r="5"/></g>
+  <g fill="#6A91A0" fill-opacity=".88"><circle cx="418" cy="469" r="7"/><circle cx="441" cy="447" r="6"/><circle cx="465" cy="476" r="8"/><circle cx="486" cy="455" r="5"/><circle cx="507" cy="484" r="6"/><circle cx="449" cy="490" r="5"/><circle cx="485" cy="431" r="6"/></g>
+  <rect x="758" y="239" width="298" height="326" rx="7" fill="#F0EEE7" stroke="#DFDDD4"/>
+  <text x="786" y="272" fill="#67685F" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">EXPLORE GROUPS</text>
+  <g font-family="Arial,sans-serif">
+    <circle cx="794" cy="319" r="6" fill="#7B9340"/><text x="811" y="323" fill="#33342E" font-size="12" font-weight="700">Segment 01</text><path d="M786 342H1028" stroke="#DFDDD4"/>
+    <circle cx="794" cy="376" r="6" fill="#C7864C"/><text x="811" y="380" fill="#33342E" font-size="12" font-weight="700">Segment 02</text><path d="M786 399H1028" stroke="#DFDDD4"/>
+    <circle cx="794" cy="433" r="6" fill="#6A91A0"/><text x="811" y="437" fill="#33342E" font-size="12" font-weight="700">Segment 03</text><path d="M786 456H1028" stroke="#DFDDD4"/>
+    <rect x="786" y="486" width="242" height="48" rx="4" fill="#252720"/><text x="806" y="516" fill="#F1EFE7" font-size="11" font-weight="700">Interactive Streamlit app</text>
   </g>
-  <g stroke="#9BE7DF" stroke-width="2" opacity=".55">
-    <path d="M260 320L420 240L520 390L700 285L850 365L965 210"/>
-    <path d="M260 320L700 285M420 240L850 365M520 390L965 210"/>
-  </g>
-  <text x="80" y="120" fill="#F7FAFC" font-family="Arial, sans-serif" font-size="42" font-weight="700">CUSTOMER SEGMENTS</text>
-  <text x="84" y="164" fill="#9BE7DF" font-family="Arial, sans-serif" font-size="22">K-MEANS  /  PCA  /  DATA INSIGHTS</text>
+  <text x="112" y="660" fill="#66675F" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.4">CUSTOMER ANALYTICS · PCA + K-MEANS</text>
 </svg>

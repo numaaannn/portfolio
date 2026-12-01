@@ -1,21 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./animation-accessibility.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Numaan Opai | Data Science & Analytics",
-  description: "Portfolio of Numaan Opai, an MCA (AI & ML) graduate focused on data science, machine learning, and practical analytics.",
+  title: "Numaan Opai — Data Science & Machine Learning",
+  description: "Selected data science, machine learning, and product projects by Numaan Opai, an MCA graduate based in Nagpur, India.",
 };
 
 export default function RootLayout({
@@ -25,11 +14,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
